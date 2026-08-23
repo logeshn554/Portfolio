@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Logesh N - AI Engineer, Prompt Engineer & ML Engineer. Specializing in GenAI, RAG Architectures, Agentic AI Systems, and High-Performance ML Solutions.">
+  <meta name="keywords" content="Logesh N, AI Engineer, ML Engineer, Prompt Engineer, GenAI, LangChain, RAG, Loopix, ResearchAI, Bannariamman Institute of Technology">
+  <meta name="author" content="Logesh N">
+  <meta property="og:title" content="Logesh N | AI & ML Engineer Portfolio">
+  <meta property="og:description" content="Portfolio of Logesh N — AI Engineer specializing in Autonomous Agents, RAG Architectures, and Full-Stack GenAI platforms.">
+  <meta property="og:type" content="website">
+  
+  <title>Logesh N | AI Engineer & ML Specialist</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Animated Canvas -->
+  <canvas id="neural-canvas"></canvas>
+  <div class="ambient-blur blur-1"></div>
+  <div class="ambient-blur blur-2"></div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-icon"><i class="fa-solid fa-brain"></i></span>
+        <span class="brand-text">LOGESH N <span class="accent-dot">.AI</span></span>
+      </a>
+
+      <div class="nav-menu" id="nav-menu">
+        <a href="#about" class="nav-link"><i class="fa-regular fa-user"></i> About</a>
+        <a href="#skills" class="nav-link"><i class="fa-solid fa-microchip"></i> Skills</a>
+        <a href="#projects" class="nav-link"><i class="fa-solid fa-cubes"></i> Projects</a>
+        <a href="#validation" class="nav-link"><i class="fa-solid fa-award"></i> Validation</a>
+        <a href="#education" class="nav-link"><i class="fa-solid fa-graduation-cap"></i> Education</a>
+        <a href="#contact" class="nav-link"><i class="fa-regular fa-envelope"></i> Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="terminal-trigger-btn" id="open-terminal-btn" title="Open AI Terminal Copilot">
+          <i class="fa-solid fa-terminal"></i> <span>Copilot</span>
+        </button>
+        <a href="#contact" class="btn-primary-sm">Hire Me</a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="status-badge glow-pulse">
+          <span class="status-dot"></span>
+          <span>Available for AI / ML Engineering Roles</span>
+        </div>
+
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Logesh N</span>
+        </h1>
+        
+        <h2 class="hero-subtitle">
+          <span class="typing-prefix">Specialize in </span>
+          <span class="typing-text" id="typing-element"></span>
+          <span class="cursor">&nbsp;</span>
+        </h2>
+
+        <p class="hero-description">
+          B.Tech AI & ML Engineer crafting Autonomous Agentic Systems, RAG Architectures, and Full-Stack GenAI platforms with fail-closed security and transactional integrity.
+        </p>
+
+        <!-- Quick Badges -->
+        <div class="hero-highlights">
+          <div class="highlight-chip">
+            <i class="fa-solid fa-trophy highlight-icon"></i>
+            <span>Google Solution Challenge <strong>Top 106 / 75k+</strong></span>
+          </div>
+          <div class="highlight-chip">
+            <i class="fa-solid fa-code highlight-icon"></i>
+            <span>LeetCode <strong>100+ Solved</strong></span>
+          </div>
+          <div class="highlight-chip">
+            <i class="fa-solid fa-flag highlight-icon"></i>
+            <span>SIH 2024 <strong>Finalist</strong></span>
+          </div>
+        </div>
+
+        <!-- Call to Actions -->
+        <div class="hero-cta-group">
+          <a href="#projects" class="btn-gradient">
+            <span>Explore Projects</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <button class="btn-glass" id="hero-copilot-btn">
+            <i class="fa-solid fa-terminal"></i>
+            <span>Launch AI Terminal</span>
+          </button>
+          <a href="https://github.com/logeshn554" target="_blank" rel="noopener" class="btn-icon-circle" title="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/logesh-n" target="_blank" rel="noopener" class="btn-icon-circle" title="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Visual Profile Card -->
+      <div class="hero-visual">
+        <div class="profile-card-wrapper glow-border">
+          <div class="profile-card">
+            <div class="avatar-frame">
+              <img src="assets/avatar.png" alt="Logesh N - AI Engineer Avatar" class="avatar-img">
+              <div class="avatar-glow"></div>
+            </div>
+            
+            <div class="card-info">
+              <h3>LOGESH N</h3>
+              <p class="card-role">AI / ML / Prompt Engineer</p>
+              <div class="card-tags">
+                <span class="tag">GenAI</span>
+                <span class="tag">RAG</span>
+                <span class="tag">LangGraph</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">ChromaDB</span>
+              </div>
+            </div>
+
+            <!-- Terminal Live Code Card -->
+            <div class="code-snippet-box">
+              <div class="snippet-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="snippet-title">agent_runtime.py</span>
+              </div>
+              <pre class="snippet-code"><code><span class="keyword">class</span> <span class="class-name">AgenticOS</span>:
+  <span class="keyword">def</span> <span class="func">__init__</span>(self):
+    self.reasoning = <span class="string">"CoT Multi-Agent"</span>
+    self.retrieval = <span class="string">"Hybrid Vector RAG"</span>
+    self.security  = <span class="string">"Fail-Closed"</span>
+
+  <span class="keyword">def</span> <span class="func">execute_goal</span>(self, goal):
+    <span class="keyword">return</span> self.orchestrate(goal)</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Stats Bar -->
+    <div class="stats-bar">
+      <div class="container stats-container">
+        <div class="stat-item">
+          <div class="stat-number" data-target="2">2+</div>
+          <div class="stat-label">Years AI Experience</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-number">Top 106</div>
+          <div class="stat-label">Google Challenge (75k+ teams)</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="100">100+</div>
+          <div class="stat-label">LeetCode Problems Solved</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-number">7.88</div>
+          <div class="stat-label">B.Tech CGPA (AIML)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle"><i class="fa-solid fa-user-gear"></i> WHO I AM</span>
+        <h2 class="section-title">Architecting <span class="gradient-text">Intelligent AI Systems</span></h2>
+        <p class="section-description">
+          Passionate AI/ML Engineer with a deep focus on LLM agentic orchestration, high-efficiency RAG pipelines, and full-stack software development.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Bio Card -->
+        <div class="glass-card bio-card">
+          <div class="bio-header">
+            <div class="bio-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <h3>Professional Summary</h3>
+          </div>
+          <p class="bio-text">
+            Pursuing a B.Tech in Artificial Intelligence & Machine Learning at <strong>Bannariamman Institute of Technology</strong>. I specialize in building hands-on GenAI-driven automation tools, agentic development environments, multi-modal research assistants, and robust vector retrieval engines.
+          </p>
+          <p class="bio-text">
+            My engineering philosophy centers around the end-to-end AI development lifecycle—from feature engineering and prompt tuning to fail-closed permissions, AST-based context parsing, and transactional rollbacks for production-grade reliability.
+          </p>
+          
+          <div class="language-box">
+            <h4><i class="fa-solid fa-language"></i> Multilingual Proficiency</h4>
+            <div class="lang-tags">
+              <span class="lang-pill"><i class="fa-solid fa-check"></i> English (Professional)</span>
+              <span class="lang-pill"><i class="fa-solid fa-check"></i> Tamil (Native)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pillar Cards -->
+        <div class="pillars-container">
+          <div class="glass-card pillar-card">
+            <div class="pillar-icon text-cyan"><i class="fa-solid fa-diagram-project"></i></div>
+            <h4>Agentic AI & Orchestration</h4>
+            <p>Architecting multi-agent execution runtimes utilizing Chain-of-Thought (CoT) reasoning, LangGraph, and Model Context Protocol (MCP) for tool integration.</p>
+          </div>
+
+          <div class="glass-card pillar-card">
+            <div class="pillar-icon text-purple"><i class="fa-solid fa-database"></i></div>
+            <h4>Hybrid RAG & Vector Search</h4>
+            <p>Designing semantic retrieval pipelines using SentenceTransformers, ChromaDB, FAISS, and Qdrant to power real-time context ingestion.</p>
+          </div>
+
+          <div class="glass-card pillar-card">
+            <div class="pillar-icon text-blue"><i class="fa-solid fa-server"></i></div>
+            <h4>Full-Stack AI Deployment</h4>
+            <p>Building high-throughput microservices with FastAPI, Flask, WebSockets, and React, deployed securely on Vercel, Render, and Docker.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Competencies / Skills Section -->
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle"><i class="fa-solid fa-layer-group"></i> TECH STACK</span>
+        <h2 class="section-title">Core <span class="gradient-text">Competencies</span></h2>
+        <p class="section-description">Comprehensive toolkit spanning Artificial Intelligence, Systems Engineering, Databases, and Cloud Infrastructure.</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Category 1: AI / ML & GenAI -->
+        <div class="glass-card skill-category-card">
+          <div class="category-header">
+            <div class="category-icon text-cyan"><i class="fa-solid fa-brain"></i></div>
+            <h3>AI / ML & GenAI</h3>
+          </div>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Generative AI & LLMs</span>
+                <span class="skill-val">Advanced</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress p-95"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>RAG Architectures & Retrieval</span>
+                <span class="skill-val">Advanced</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress p-90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Agentic AI & LangChain / LangGraph</span>
+                <span class="skill-val">Advanced</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress p-90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Vector Databases (ChromaDB, Qdrant, FAISS)</span>
+                <span class="skill-val">Advanced</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress p-85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Machine Learning & Feature Engineering</span>
+                <span class="skill-val">Proficient</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress p-85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Prompt Engineering & CoT Reasoning</span>
+                <span class="skill-val">Expert</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress p-95"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 2: Programming & Systems -->
+        <div class="glass-card skill-category-card">
+          <div class="category-header">
+            <div class="category-icon text-purple"><i class="fa-solid fa-code"></i></div>
+            <h3>Programming & Systems</h3>
+          </div>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Python</span>
+                <span class="skill-val">Expert</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress p-95"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>FastAPI & Flask</span>
+                <span class="skill-val">Advanced</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress p-90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>React.js / Vite</span>
+                <span class="skill-val">Proficient</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress p-85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>C / C++ & Java</span>
+                <span class="skill-val">Proficient</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress p-80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>PostgreSQL / MySQL / SQL</span>
+                <span class="skill-val">Proficient</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress p-85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>WebSockets & Rest APIs</span>
+                <span class="skill-val">Advanced</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress p-90"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 3: Cloud, Tools & Protocols -->
+        <div class="glass-card skill-category-card">
+          <div class="category-header">
+            <div class="category-icon text-blue"><i class="fa-solid fa-cloud"></i></div>
+            <h3>Cloud, DevOps & Protocols</h3>
+          </div>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Model Context Protocol (MCP)</span>
+                <span class="skill-val">Advanced</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress p-90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Docker Containerization</span>
+                <span class="skill-val">Proficient</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress p-80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Git & GitHub Version Control</span>
+                <span class="skill-val">Advanced</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress p-95"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Google Cloud Platform (GCP)</span>
+                <span class="skill-val">Proficient</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress p-80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Vercel & Render Deployment</span>
+                <span class="skill-val">Expert</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress p-95"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Whisper & Speech Synthesis (TTS)</span>
+                <span class="skill-val">Proficient</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress p-85"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects Section -->
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle"><i class="fa-solid fa-code-fork"></i> FEATURED WORK</span>
+        <h2 class="section-title">Flagship <span class="gradient-text">AI Projects</span></h2>
+        <p class="section-description">Real-world AI infrastructure, multi-agent frameworks, and specialized research tools built from the ground up.</p>
+      </div>
+
+      <div class="projects-list">
+        
+        <!-- Project 1: Loopix -->
+        <div class="glass-card project-card">
+          <div class="project-media">
+            <img src="assets/loopix.png" alt="Loopix AI-Native Developer IDE Preview" class="project-img">
+            <div class="project-overlay">
+              <a href="https://loopix-five.vercel.app/" target="_blank" rel="noopener" class="overlay-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open App</a>
+              <a href="https://github.com/logeshn554/Loopix__.git" target="_blank" rel="noopener" class="overlay-btn secondary"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+
+          <div class="project-content">
+            <div class="project-badge"><i class="fa-solid fa-microchip"></i> Agentic OS & IDE</div>
+            <h3 class="project-title">Loopix — AI-Native Developer IDE</h3>
+            
+            <p class="project-description">
+              Architected an AI-native developer IDE and autonomous agentic OS featuring 8 execution modes (Plan, Code, Debug, Review, Autonomous), multi-agent runtime using CoT reasoning, AST-based context assembly, and hybrid RAG retrieval. Built with a fail-closed permission engine and transactional atomic file rollbacks.
+            </p>
+
+            <div class="project-highlights-grid">
+              <div class="feat-item"><i class="fa-solid fa-check text-cyan"></i> 8 Execution Modes</div>
+              <div class="feat-item"><i class="fa-solid fa-check text-cyan"></i> CoT Multi-Agent Runtime</div>
+              <div class="feat-item"><i class="fa-solid fa-check text-cyan"></i> Fail-Closed Security Engine</div>
+              <div class="feat-item"><i class="fa-solid fa-check text-cyan"></i> Transactional File Rollbacks</div>
+            </div>
+
+            <div class="tech-stack-list">
+              <span class="tech-tag">FastAPI</span>
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">LangGraph</span>
+              <span class="tech-tag">ChromaDB</span>
+              <span class="tech-tag">WebSockets</span>
+              <span class="tech-tag">MCP Integration</span>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://loopix-five.vercel.app/" target="_blank" rel="noopener" class="btn-gradient-sm">
+                <span>Live Demo</span> <i class="fa-solid fa-external-link"></i>
+              </a>
+              <a href="https://github.com/logeshn554/Loopix__.git" target="_blank" rel="noopener" class="btn-outline-sm">
+                <i class="fa-brands fa-github"></i> GitHub Repository
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: ResearchAI -->
+        <div class="glass-card project-card reverse">
+          <div class="project-media">
+            <img src="assets/researchai.png" alt="ResearchAI Workspace Preview" class="project-img">
+            <div class="project-overlay">
+              <a href="https://logeshn554-airesearchassistant1.vercel.app/" target="_blank" rel="noopener" class="overlay-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open App</a>
+            </div>
+          </div>
+
+          <div class="project-content">
+            <div class="project-badge badge-purple"><i class="fa-solid fa-flask"></i> AI Research Workspace</div>
+            <h3 class="project-title">ResearchAI — AI-Powered Research Workspace</h3>
+            
+            <p class="project-description">
+              Full-stack AI research workspace that ingests PDF/DOCX/TXT papers and automatically extracts 13 structural fields using a LangGraph multi-agent pipeline. Integrates arXiv and Semantic Scholar APIs with SentenceTransformer embeddings for literature similarity scoring (0–100%) and ChromaDB RAG retrieval.
+            </p>
+
+            <div class="project-highlights-grid">
+              <div class="feat-item"><i class="fa-solid fa-check text-purple"></i> 13-Field Structured Extraction</div>
+              <div class="feat-item"><i class="fa-solid fa-check text-purple"></i> 0–100% Literature Similarity</div>
+              <div class="feat-item"><i class="fa-solid fa-check text-purple"></i> Voice I/O (Whisper + TTS)</div>
+              <div class="feat-item"><i class="fa-solid fa-check text-purple"></i> AI Architecture Diagram Generator</div>
+            </div>
+
+            <div class="tech-stack-list">
+              <span class="tech-tag">SentenceTransformers</span>
+              <span class="tech-tag">arXiv API</span>
+              <span class="tech-tag">Semantic Scholar</span>
+              <span class="tech-tag">ChromaDB</span>
+              <span class="tech-tag">React / Vite</span>
+              <span class="tech-tag">Whisper Speech</span>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://logeshn554-airesearchassistant1.vercel.app/" target="_blank" rel="noopener" class="btn-gradient-sm purple">
+                <span>Live Workspace</span> <i class="fa-solid fa-external-link"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Validation & Achievements Section -->
+  <section class="section validation-section" id="validation">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle"><i class="fa-solid fa-shield-halved"></i> RECOGNITION</span>
+        <h2 class="section-title">Validation & <span class="gradient-text">Elite Competencies</span></h2>
+        <p class="section-description">Proven track record in national hackathons, global solution challenges, and algorithmic problem solving.</p>
+      </div>
+
+      <div class="validation-grid">
+        <!-- Card 1: Google Solution Challenge -->
+        <div class="glass-card val-card highlight-glow">
+          <div class="val-icon text-gold"><i class="fa-solid fa-trophy"></i></div>
+          <div class="val-badge">Global Top 106</div>
+          <h3>Google Solution Challenge</h3>
+          <p class="val-desc">
+            Selected among the <strong>Top 106 teams out of 75,000+ teams globally</strong> in the Google Solution Challenge, demonstrating tech innovation, teamwork, and real-world engineering capability.
+          </p>
+        </div>
+
+        <!-- Card 2: Smart India Hackathon -->
+        <div class="glass-card val-card">
+          <div class="val-icon text-cyan"><i class="fa-solid fa-flag"></i></div>
+          <div class="val-badge">National Finalist</div>
+          <h3>Smart India Hackathon (SIH) 2024</h3>
+          <p class="val-desc">
+            Participated as a key team member in <strong>SIH 2024</strong>, collaborating intensively to build scalable software solutions for complex problem statements.
+          </p>
+        </div>
+
+        <!-- Card 3: LeetCode -->
+        <div class="glass-card val-card">
+          <div class="val-icon text-purple"><i class="fa-solid fa-code"></i></div>
+          <div class="val-badge">100+ Solved</div>
+          <h3>LeetCode Problem Solving</h3>
+          <p class="val-desc">
+            Solved <strong>100+ algorithm & data structure challenges</strong> on LeetCode, showcasing disciplined optimization and clean code practices.
+          </p>
+          <a href="https://leetcode.com/logeshn554" target="_blank" rel="noopener" class="val-link">
+            <span>View LeetCode Profile</span> <i class="fa-solid fa-chevron-right"></i>
+          </a>
+        </div>
+
+        <!-- Card 4: Hands-on AI Experience -->
+        <div class="glass-card val-card">
+          <div class="val-icon text-blue"><i class="fa-solid fa-gears"></i></div>
+          <div class="val-badge">2+ Years Practical</div>
+          <h3>AI System Implementation</h3>
+          <p class="val-desc">
+            Gained <strong>2+ years of hands-on experience</strong> bridging theoretical AI concepts with production-ready code base implementations and cloud hosting.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="section education-section" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle"><i class="fa-solid fa-graduation-cap"></i> ACADEMICS</span>
+        <h2 class="section-title">Education & <span class="gradient-text">Qualifications</span></h2>
+      </div>
+
+      <div class="timeline">
+        <!-- Item 1: B.Tech AIML -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-date"><i class="fa-regular fa-calendar"></i> 2022 – 2026</span>
+              <span class="timeline-score badge-cyan">CGPA: 7.88</span>
+            </div>
+            <h3 class="timeline-title">B.Tech – Artificial Intelligence & Machine Learning</h3>
+            <p class="timeline-institution"><i class="fa-solid fa-university"></i> Bannariamman Institute of Technology</p>
+            <p class="timeline-desc">
+              Focusing on Machine Learning algorithms, Deep Learning, Natural Language Processing, Vector Databases, Autonomous Systems, and Software Engineering principles.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 2: Class 12 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-date"><i class="fa-regular fa-calendar"></i> High School</span>
+              <span class="timeline-score badge-purple">Score: 92.33%</span>
+            </div>
+            <h3 class="timeline-title">Class 12 Higher Secondary</h3>
+            <p class="timeline-institution"><i class="fa-solid fa-school"></i> State Board Examination</p>
+            <p class="timeline-desc">
+              Graduated with distinction scoring 92.33% with major emphasis on Mathematics, Computer Science, and Physics.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Terminal Copilot Modal -->
+  <div class="terminal-modal" id="terminal-modal">
+    <div class="terminal-modal-content glass-card">
+      <div class="terminal-header">
+        <div class="terminal-controls">
+          <span class="dot red" id="close-terminal-dot"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <div class="terminal-title">
+          <i class="fa-solid fa-terminal"></i> logesh-ai-agentic-copilot v2.4 (interactive)
+        </div>
+        <button class="terminal-close-btn" id="close-terminal-btn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="terminal-body" id="terminal-output">
+        <div class="terminal-line welcome-text">
+          Welcome to <span class="gradient-text font-bold">Logesh N's Interactive AI Copilot Shell</span>!
+        </div>
+        <div class="terminal-line">
+          Type <span class="cmd-highlight">help</span> to see available commands or ask any question.
+        </div>
+        <div class="terminal-line text-dim">
+          ------------------------------------------------------------------
+        </div>
+      </div>
+
+      <form class="terminal-input-row" id="terminal-form">
+        <span class="terminal-prompt">logesh@ai-os:~$</span>
+        <input type="text" id="terminal-input" placeholder="Type a command (e.g., 'projects', 'skills', 'contact', 'hired')..." autocomplete="off">
+        <button type="submit" class="terminal-send"><i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle"><i class="fa-regular fa-paper-plane"></i> GET IN TOUCH</span>
+        <h2 class="section-title">Let's Build <span class="gradient-text">Something Extraordinary</span></h2>
+        <p class="section-description">Open for AI/ML engineering positions, GenAI research collaborations, and ambitious projects.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Information Cards -->
+        <div class="contact-info-column">
+          <div class="glass-card contact-card" id="copy-email-card" style="cursor: pointer;">
+            <div class="contact-icon text-cyan"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <p class="contact-detail" id="email-text">logeshn554@gmail.com</p>
+              <span class="copy-hint"><i class="fa-regular fa-copy"></i> Click to copy email</span>
+            </div>
+          </div>
+
+          <div class="glass-card contact-card">
+            <div class="contact-icon text-purple"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <h4>Phone</h4>
+              <p class="contact-detail">+91 6383364683</p>
+            </div>
+          </div>
+
+          <div class="glass-card contact-card">
+            <div class="contact-icon text-blue"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <h4>Location & College</h4>
+              <p class="contact-detail">Tamil Nadu, India • Bannariamman Institute of Technology</p>
+            </div>
+          </div>
+
+          <!-- Social Links -->
+          <div class="social-links-grid">
+            <a href="https://www.linkedin.com/in/logesh-n" target="_blank" rel="noopener" class="glass-card social-btn">
+              <i class="fa-brands fa-linkedin-in social-icon linkedin"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://github.com/logeshn554" target="_blank" rel="noopener" class="glass-card social-btn">
+              <i class="fa-brands fa-github social-icon github"></i>
+              <span>GitHub</span>
+            </a>
+            <a href="https://leetcode.com/logeshn554" target="_blank" rel="noopener" class="glass-card social-btn">
+              <i class="fa-solid fa-code social-icon leetcode"></i>
+              <span>LeetCode</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Direct Message Form -->
+        <div class="glass-card contact-form-card">
+          <h3>Send Direct Message</h3>
+          <form id="direct-message-form">
+            <div class="form-group">
+              <label for="form-name">Your Name</label>
+              <input type="text" id="form-name" placeholder="John Doe" required>
+            </div>
+
+            <div class="form-group">
+              <label for="form-email">Your Email</label>
+              <input type="email" id="form-email" placeholder="john@company.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="form-message">Message</label>
+              <textarea id="form-message" rows="4" placeholder="Hi Logesh, we would love to discuss an AI Engineer role..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-gradient w-full">
+              <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <div id="form-status" class="form-status-msg"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <h3>LOGESH N</h3>
+        <p>AI Engineer | Prompt Engineer | ML Engineer</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#validation">Validation</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-copy">
+        <p>&copy; 2026 Logesh N. All rights reserved. Crafted with AI Precision.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Notification Toast -->
+  <div id="toast" class="toast">
+    <i class="fa-solid fa-circle-check toast-icon"></i>
+    <span id="toast-msg">Copied to clipboard!</span>
+  </div>
+
+  <!-- Custom Script -->
+  <script src="script.js"></script>
+</body>
+</html>
