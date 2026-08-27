@@ -280,14 +280,14 @@ function initTerminalCopilot() {
 
     contact: `Contact Logesh N:
   • Phone: +91 6383364683
-  • Email: logeshn554@gmail.com
+  • Email: logeshlogesh.n554@gmail.com
   • LinkedIn: https://www.linkedin.com/in/logesh-n-76277232a/
   • GitHub: https://github.com/logeshn554
   • LeetCode: https://leetcode.com/u/logesh_554/`,
 
     hired: `<span class="gradient-text font-bold">🚀 OUTSTANDING DECISION!</span>
 Logesh N is available to architect and engineer cutting-edge AI systems for your team.
-Contact +91 6383364683 or email logeshn554@gmail.com!`
+Contact +91 6383364683 or email logeshlogesh.n554@gmail.com!`
   };
 
   form.addEventListener('submit', (e) => {
@@ -329,7 +329,7 @@ function initCopyEmail() {
   if (!copyCard) return;
 
   copyCard.addEventListener('click', () => {
-    const email = 'logeshn554@gmail.com';
+    const email = 'logeshlogesh.n554@gmail.com';
     navigator.clipboard.writeText(email).then(() => {
       showToast(`Copied ${email} to clipboard!`);
     }).catch(() => {
